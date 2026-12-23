@@ -7,4 +7,4 @@ my projects are private so you can't see them
 
 💞️ I'm looking for cooperation in game development projects at different levels
 
-📫 reach me -> website : https://mrbaz1997.github.io email: edris.baz@gmail.com linkedIn: www.linkedin.com/in/edris-baz-358388102
+📫 reach me -> website : [mr-baz.github.io](https://mr-baz.github.io) email: edris.baz@gmail.com linkedIn: [www.linkedin.com/in/idris-baz](https://www.linkedin.com/in/idris-baz)
